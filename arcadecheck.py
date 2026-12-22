@@ -1185,7 +1185,7 @@ def self_test():
     import threading
     import time
     from http.server import BaseHTTPRequestHandler, HTTPServer
-    from urllib.parse import parse_qs, urlsplit
+    from urllib.parse import urlsplit
 
     check, raises, passed, failed = _harness()
 
